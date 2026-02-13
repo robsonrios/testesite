@@ -7,16 +7,16 @@ input{
 /* referenciar classe */
 .nomeclasse {
 
-    background: ;
+    background: #fff;
     color: #aaa;
 }
 
 /* referenciar classe dentro da outra */
 
-.nomeclasse: subclasse
 /* referenciar id */
 #nome{
 
 }
+
 
 /* ver sibre importants */
